@@ -14,7 +14,17 @@ const translations = {
     "nav-inicio": "Inicio",
     "nav-menu": "Menú",
     "nav-reservas": "Reservas",
-    "nav-impacto": "Impacto Social"
+    "nav-impacto": "Impacto Social",
+    "nav-inicio": "Inicio",
+    "nav-menu": "Menú",
+    "nav-reservas": "Reservas",
+    "nav-impacto": "Impacto Social",
+    "heroTitulo": "Nuestro Menú",
+    "heroTexto": "Entradas, platos principales, postres y bebidas pensadas para todos los gustos.",
+    "entradas": "Entradas",
+    "bruschetta": "Bruschetta artesanal",
+    "bruschetta-desc": "Pan tostado, tomate, ajo y aceite de oliva.",
+    "footer": "© 2025 El Sabor de la Noche — Menú",
   },
   en: {
     "titulo-seccion": "Book Your Table",
@@ -59,3 +69,4 @@ document.getElementById("language-selector").addEventListener("change", (e) => {
     el.textContent = translations[lang][key];
   });
 });
+
