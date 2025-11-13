@@ -1,4 +1,3 @@
-/* Tipografía */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
 
 :root{
@@ -16,7 +15,7 @@ body{
   color:var(--dark);
   background:var(--white);
   margin:0;
-  padding-top:70px; /* espacio para navbar fija */
+  padding-top:70px;
   line-height:1.6;
 }
 
@@ -30,7 +29,7 @@ body{
 }
 .btn-orange:hover, .btn-warning:hover{ background-color:var(--orange-strong); border-color:var(--orange-strong); }
 
-/* Hero (index) */
+/* Hero */
 .hero-section {
   height: 86vh;
   background: 
@@ -55,9 +54,9 @@ body{
   color:var(--white);
 }
 
-/* ===== Ajustes de la página de reservas ===== */
+/*reservas*/
 .reservas-section {
-  min-height: 90vh; /* Ocupa casi toda la pantalla */
+  min-height: 90vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
