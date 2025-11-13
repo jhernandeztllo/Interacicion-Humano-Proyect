@@ -1,0 +1,122 @@
+/* Tipografía */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root{
+  --orange:#f37021;
+  --orange-strong:#e35b11;
+  --dark:#1a1a1a;
+  --muted:#6b6b6b;
+  --white:#ffffff;
+  --light:#f8f6f3;
+}
+
+*{box-sizing:border-box;}
+body{
+  font-family: 'Poppins', sans-serif;
+  color:var(--dark);
+  background:var(--white);
+  margin:0;
+  padding-top:70px; /* espacio para navbar fija */
+  line-height:1.6;
+}
+
+/* Navbar */
+.navbar-brand{ font-weight:600; }
+.text-orange{ color:var(--orange) !important; }
+.btn-orange, .btn-warning{
+  background-color:var(--orange);
+  border-color:var(--orange);
+  color:var(--white);
+}
+.btn-orange:hover, .btn-warning:hover{ background-color:var(--orange-strong); border-color:var(--orange-strong); }
+
+/* Hero (index) */
+.hero-section {
+  height: 86vh;
+  background: 
+    linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('../image/mesas1.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+}
+
+.hero-menu{
+  height:36vh;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.25)),
+    url('../image/restaurante.jpg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:var(--white);
+}
+
+/* ===== Ajustes de la página de reservas ===== */
+.reservas-section {
+  min-height: 90vh; /* Ocupa casi toda la pantalla */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Sections */
+.bg-light{ background:var(--light) !important; }
+
+/* Cards */
+.card{ border-radius:10px; overflow:hidden; }
+.card img{ object-fit:cover; height:250px; width:100%; }
+
+/* Forms */
+form input, form select, form textarea{ border-radius:6px; border:1px solid #e6e6e6; }
+
+/* Footer */
+footer{ background:var(--dark); color:var(--white); }
+
+/* Responsiveness */
+@media (max-width:768px){
+  .hero-section{ height:60vh; padding:2rem 1rem; }
+  .card img{ height:180px; }
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+.text-orange {
+  color: #e67e22;
+}
+
+.navbar-brand {
+  color: #e67e22 !important;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-link.active {
+  color: #e67e22 !important;
+  font-weight: 500;
+}
+
+.btn-warning {
+  background-color: #e67e22;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-warning:hover {
+  background-color: #cf6a13;
+}
+
+.reservas-section {
+  min-height: 90vh;
+}
+
+.contacto p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
